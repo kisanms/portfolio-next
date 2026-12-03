@@ -10,6 +10,7 @@ import thumbnailPort5 from "../../assets/qr thumnail.png"; // Ensure this file e
 import thumbnailPort6 from "../../assets/f7.png"; // Ensure this file exists
 import thumbnailPort7 from "../../assets/f8.png"; // Ensure this file exists
 import thumbnailPort8 from "../../assets/f9.png"; // Ensure this file exists
+import thumbnailPort9 from "../../assets/icon.ico"; // Ensure this file exists
 import { StaticImageData } from "next/image";
 
 // Project type definition
@@ -101,6 +102,15 @@ const projects: Project[] = [
     image: thumbnailPort8,
     link: "https://lenadena-one-stop-solution.vercel.app/", // Update with actual link
     github: "https://github.com/kisanms/lenadena-ledger",
+  },
+  {
+    title: "9. Suchi Billing Software",
+    description:
+      " SuchiBill Desktop makes bills on your own PC. Your shop's data stays with you, and you can keep a backup in your own Google Drive.",
+    tags: ["Electron", "Vite", "Tanstack","SQLite","Windows","Desktop"],
+    image: thumbnailPort9,
+    link: "https://kirana-license-harbor.lovable.app/download", // Update with actual link
+    github: "https://kirana-license-harbor.lovable.app/download",
   }
 ];
 
