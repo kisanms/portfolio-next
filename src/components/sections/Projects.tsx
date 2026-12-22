@@ -109,7 +109,7 @@ const projects: Project[] = [
       " SuchiBill Desktop makes bills on your own PC. Your shop's data stays with you, and you can keep a backup in your own Google Drive.",
     tags: ["Electron", "Vite", "Tanstack","SQLite","Windows","Desktop"],
     image: thumbnailPort9,
-    link: "https://kirana-license-harbor.lovable.app/download", // Update with actual link
+    link: "https://kirana-license-harbor.lovable.app/home", // Update with actual link
     github: "https://kirana-license-harbor.lovable.app/download",
   }
 ];
