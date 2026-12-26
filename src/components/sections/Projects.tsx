@@ -11,6 +11,7 @@ import thumbnailPort6 from "../../assets/f7.png"; // Ensure this file exists
 import thumbnailPort7 from "../../assets/f8.png"; // Ensure this file exists
 import thumbnailPort8 from "../../assets/f9.png"; // Ensure this file exists
 import thumbnailPort9 from "../../assets/icon.ico"; // Ensure this file exists
+import thumbnailPort10 from "../../assets/f10.png"; // Ensure this file exists
 import { StaticImageData } from "next/image";
 
 // Project type definition
@@ -111,6 +112,15 @@ const projects: Project[] = [
     image: thumbnailPort9,
     link: "https://kirana-license-harbor.lovable.app/home", // Update with actual link
     github: "https://kirana-license-harbor.lovable.app/download",
+  },
+   {
+    title: "10. BulkID-Pro",
+    description:
+      " BulkID-Pro Generate 1,000+ Print-Ready ID Cards in Minutes",
+    tags: ["Electron", "Vite", "Tanstack","SQLite","Windows","Desktop"],
+    image: thumbnailPort10,
+    link: "https://bulkid-pro.vercel.app/", // Update with actual link
+    github: "https://bulkid-pro.vercel.app/",
   }
 ];
 
