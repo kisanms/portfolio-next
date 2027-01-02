@@ -12,6 +12,8 @@ import thumbnailPort7 from "../../assets/f8.png"; // Ensure this file exists
 import thumbnailPort8 from "../../assets/f9.png"; // Ensure this file exists
 import thumbnailPort9 from "../../assets/icon.ico"; // Ensure this file exists
 import thumbnailPort10 from "../../assets/f10.png"; // Ensure this file exists
+import thumbnailPort11 from "../../assets/f11.png"; // Ensure this file exists
+
 import { StaticImageData } from "next/image";
 
 // Project type definition
@@ -121,6 +123,15 @@ const projects: Project[] = [
     image: thumbnailPort10,
     link: "https://bulkid-pro.vercel.app/", // Update with actual link
     github: "https://bulkid-pro.vercel.app/",
+  },
+  {
+    title: "11. Assembly-Lens",
+    description:
+      "Inspect, explode, isolate, and identify every part of any 3D model or blueprint with AI.",
+    tags: ["ThreeJS", "Vite", "Tanstack","Gemini","Python"],
+    image: thumbnailPort11,
+    link: "https://assembly-lens.vercel.app/", // Update with actual link
+    github: "https://github.com/kisanms/blueprint-to-model",
   }
 ];
 
